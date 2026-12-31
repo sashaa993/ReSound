@@ -2,9 +2,11 @@
 
 <div align="center">
 
-**Windows 10 и 11 x64**　 ·　 **Версия 0.1.1**　 ·　 **RU · EN**
+**Windows 10 и 11 x64**　 ·　 **Предварительная версия 0.1.1**　 ·　 **RU · EN**
 
-[Релизы](https://github.com/sashaa993/ReSound/releases)　 ·　 [Руководство](docs/GUIDE.md)　 ·　 [Что нового](CHANGELOG.md)　 ·　 [Сообщить об ошибке](https://github.com/sashaa993/ReSound/issues/new)
+**[Скачать установщик · 141 МБ](https://github.com/sashaa993/ReSound/releases/download/v0.1.1/ReSound-Setup-0.1.1-x64.exe)**　 ·　 **[ZIP без установки · 148 МБ](https://github.com/sashaa993/ReSound/releases/download/v0.1.1/ReSound-0.1.1-Windows-x64.zip)**
+
+[Релиз и SHA-256](https://github.com/sashaa993/ReSound/releases/tag/v0.1.1)　 ·　 [Руководство](docs/GUIDE.md)　 ·　 [Что нового](CHANGELOG.md)　 ·　 [Сообщить об ошибке](https://github.com/sashaa993/ReSound/issues/new)
 
 </div>
 
@@ -68,7 +70,7 @@
 
 ## Первый запуск
 
-1. Загляни в [Releases](https://github.com/sashaa993/ReSound/releases). Для Windows предусмотрены установщик и ZIP со сборкой без установки. Если релиз ещё не опубликован, используй [запуск из исходников](#запуск-из-исходников).
+1. Запусти установщик или полностью распакуй ZIP и открой `ReSound.exe`. Если обновляешься с 0.1.0, сначала закрой плеер через «Выйти» в меню значка ReSound в трее.
 2. Открой ReSound и перетащи папку с музыкой в окно. Для импорта с общей картинкой выбери **«Добавить → Треки с обложкой»**.
 3. В разделе «Альбомы» выбери пластинку и нажми «Слушать». Крестик по умолчанию сворачивает плеер в трей. Полностью закрыть его можно через **«Выйти»** в меню значка ReSound.
 
